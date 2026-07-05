@@ -1,0 +1,335 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #e8e0d5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+    background-image:
+      radial-gradient(ellipse at 90% 10%, rgba(180,160,120,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse at 10% 90%, rgba(180,160,120,0.12) 0%, transparent 60%);
+  }
+
+  .page-wrapper {
+    width: 100%;
+    max-width: 620px;
+    display: grid;
+    gap: 28px;
+  }
+
+
+  .page-header {
+    display: grid;
+    gap: 6px;
+  }
+
+  .sun-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 4px;
+  }
+
+  .label-minha-conta {
+    font-family: 'Arial', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #b5924c;
+  }
+
+  .page-title {
+    font-size: 36px;
+    font-weight: 400;
+    color: #2c2416;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+
+  .page-subtitle {
+    font-family: 'Arial', sans-serif;
+    font-size: 13px;
+    color: #7a6a55;
+    line-height: 1.55;
+    max-width: 280px;
+  }
+
+  .form-card {
+    background: #f5f0ea;
+    border-radius: 16px;
+    padding: 32px 28px 28px;
+    box-shadow: 0 2px 18px rgba(80, 60, 20, 0.07);
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 20px;
+  }
+
+
+  .field-full {
+    grid-column: 1 / -1;
+  }
+
+
+  .field-group {
+    display: grid;
+    gap: 6px;
+  }
+
+  .field-label {
+    font-family: 'Arial', sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #4a3c28;
+    letter-spacing: 0.01em;
+  }
+
+  .input-wrapper {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    align-items: center;
+    background: #ffffff;
+    border: 1.5px solid #ddd4c4;
+    border-radius: 8px;
+    padding: 0 12px 0 0;
+    transition: border-color 0.2s;
+  }
+
+  .input-wrapper:focus-within {
+    border-color: #b5924c;
+    box-shadow: 0 0 0 3px rgba(181, 146, 76, 0.12);
+  }
+
+  .input-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 12px;
+    color: #b5924c;
+  }
+
+  .input-icon svg {
+    width: 16px;
+    height: 16px;
+    stroke: #b5924c;
+    fill: none;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+
+  .input-wrapper input,
+  .input-wrapper select {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Arial', sans-serif;
+    font-size: 13px;
+    color: #4a3c28;
+    padding: 13px 0;
+    width: 100%;
+  }
+
+  .input-wrapper input::placeholder {
+    color: #b8a990;
+  }
+
+  .select-wrapper {
+    display: grid;
+    grid-template-columns: 36px 1fr 28px;
+    align-items: center;
+    background: #ffffff;
+    border: 1.5px solid #ddd4c4;
+    border-radius: 8px;
+    padding: 0;
+    transition: border-color 0.2s;
+  }
+
+  .select-wrapper:focus-within {
+    border-color: #b5924c;
+    box-shadow: 0 0 0 3px rgba(181, 146, 76, 0.12);
+  }
+
+  .select-wrapper .input-icon {
+    padding-left: 12px;
+  }
+
+  .select-wrapper select {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Arial', sans-serif;
+    font-size: 13px;
+    color: #b8a990;
+    padding: 13px 0;
+    width: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+  }
+
+  .select-wrapper select:valid {
+    color: #4a3c28;
+  }
+
+  .select-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 10px;
+    pointer-events: none;
+    color: #b5924c;
+  }
+
+  .select-arrow svg {
+    width: 14px;
+    height: 14px;
+    stroke: #b5924c;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+
+  .btn-save {
+    grid-column: 1 / -1;
+    background: #7a6030;
+    color: #f5f0ea;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 24px;
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    
+    margin-top: 8px;
+  }
+
+  .btn-save:hover {
+    background: #6a5228;
+  }
+
+  .btn-save:active {
+    transform: scale(0.99);
+  }
+
+
+  @media (max-width: 480px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .field-full {
+      grid-column: 1;
+    }
+
+    .btn-save {
+      grid-column: 1;
+    }
+
+    .page-title {
+      font-size: 28px;
+    }
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfbf7;
+    color: #333;
+}
+
+.page-container {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fcfbf7;
+    border-bottom: 1px solid #eae6df;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #705328;
+    letter-spacing: 2px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #666;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    color: #666;
+    cursor: pointer;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    color: #666;
+    cursor: pointer;
+}
+
+a {
+    font-size: 24px;
+    font-weight: bold;
+    color: #705328;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.site-footer {
+  background-color: var(--color-background);
+  border-top: 1px solid var(--color-light-gray);
+  padding: 18px 24px;
+  text-align: center;
+  margin-top: 40px; /* Adiciona um espaçamento entre o grid de produtos e o footer */
+}
+
+.site-footer__text {
+  font-size: 0.7rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  color: var(--color-light-text);
+  text-transform: uppercase;
+}
